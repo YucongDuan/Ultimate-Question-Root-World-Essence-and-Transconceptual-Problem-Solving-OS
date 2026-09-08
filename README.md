@@ -1,6 +1,8 @@
 # GENESIS-OMEGA 87
 
-**Ultimate Question Root, World-Essence and Transconceptual Problem-Solving OS**
+Created by Yucong Duan (段玉聪).
+
+Ultimate Question Root, World-Essence and Transconceptual Problem-Solving OS
 
 GENESIS-OMEGA 87 compiles a declared problem into eight operational preconceptual operators (difference, relation, constraint, transformation, reconstructive memory, value selection, world actualization and successor regeneration), preserves rival world models, proposes discriminating actions, and recompiles results into a human-auditable DIKWP packet.
 
